@@ -1,0 +1,32 @@
+# Run from repository root:
+# conda env create -f VRE_GEODES/environment-tutorial.yml
+# conda env update -n tutos-vre-portable -f VRE_GEODES/environment-tutorial.yml
+name: tutos-vre-portable
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - leafmap
+  - odc-stac
+  - pystac-client
+  - xarray
+  - rioxarray
+  - zarr
+  - dask
+  - distributed
+  - rasterio
+  - libgdal-jp2openjpeg
+  - pandas
+  - matplotlib
+  - pyproj
+  - shapely
+  - openeo
+  - pip:
+      - jupytergis==0.18.1
+      - jupytergis_lab==0.18.1
+      - jupyter-tiler==0.10.0
+      - xarray-eopf
+      - cast-value-rs>=0.4.2
+      - openeo[localprocessing]==0.55.0
